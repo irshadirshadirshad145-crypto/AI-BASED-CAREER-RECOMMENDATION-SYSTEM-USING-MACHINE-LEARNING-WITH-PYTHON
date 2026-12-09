@@ -1,0 +1,6 @@
+{
+  "name": "AI-Based Career Recommendation System",
+  "description": "A Machine Learning-powered career recommendation platform using a trained Python Scikit-learn Random Forest Classifier to guide students toward suitable technology and analytics careers.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
